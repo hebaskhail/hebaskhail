@@ -11,7 +11,7 @@ Most of my day-to-day work lives in private organization repositories, so the co
 | Languages | TypeScript, JavaScript, SQL |
 | Backend | Node.js, NestJS, Express, Passport.js |
 | Data | PostgreSQL, TypeORM, MongoDB, Redis |
-| Frontend | Vue.js |
+| Frontend | React, Next.js |
 | Practices | REST API design, authentication and RBAC, design patterns, clean code |
 
 ## Selected projects
