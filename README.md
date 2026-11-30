@@ -18,7 +18,7 @@ Most of my day-to-day work lives in private organization repositories, so the co
 
 - **[Blog-Management-System](https://github.com/hebaskhail/Blog-Management-System)**: blog platform API with user authentication, built with NestJS, TypeORM, and PostgreSQL.
 - **[Task-Management-System](https://github.com/hebaskhail/Task-Management-System)**: task API with pagination and status filtering, paired with a [Vue.js frontend](https://github.com/hebaskhail/Task-Management-Frontend).
-- **[Events-Nest-Backend](https://github.com/hebaskhail/Events-Nest-Backend)**: NestJS backend for an events application.
+- **[Shopping-List-App](https://github.com/hebaskhail/Shopping-List-App)**: REST API for managing products and shopping lists, built with Express.
 - **[library-management-db](https://github.com/hebaskhail/library-management-db)**: normalized PostgreSQL schema with indexing and optimized queries.
 - **[auth-passport](https://github.com/hebaskhail/auth-passport)**: modular authentication with JWT, OAuth, and role-based access control.
 
